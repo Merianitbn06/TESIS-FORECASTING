@@ -4,3 +4,4 @@ numpy
 tensorflow-cpu
 matplotlib
 openpyxl
+scikit-learn
