@@ -1,6 +1,6 @@
 streamlit
 pandas
 numpu
-torch
+tensorflow
 matlotlib
-scikit-learn
+openpyxl
