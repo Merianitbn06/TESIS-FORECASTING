@@ -1,6 +1,6 @@
 streamlit
 pandas
-numpu
+numpy
 tensorflow-cpu
 matlotlib
 openpyxl
